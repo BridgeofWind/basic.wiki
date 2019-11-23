@@ -1,0 +1,5 @@
+
+//匹配正则表达式
+boolean b = Pattern.compile("[0-9]{4}").matcher("1234").find();
+//字符串完全匹配
+boolean matches = "1234".matches("\"[0-9]{4}\"");
